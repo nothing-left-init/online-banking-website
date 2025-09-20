@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Your Account - SecureBank Pro</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Join SecureBank Pro - Create your secure digital banking account in minutes with our streamlined, security-focused registration process." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsecurebank1353back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background min-h-screen">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-card sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v8c0 7.732 5.943 14.067 13.6 14.933.5.067 1.3.067 1.8 0C27.057 30.067 33 23.732 33 16V8L16 2zm0 2.236L6 9.236v6.764c0 6.268 4.943 11.467 10 12.236 5.057-.769 10-5.968 10-12.236V9.236L16 4.236z"/>
+                            <path d="M14 12h4v8h-4v-8zm2-4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold text-primary">SecureBank Pro</h1>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage_banking_dashboard_hub.html" class="text-secondary-600 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Home</a>
+                        <a href="user_dashboard_financial_command_center.html" class="text-secondary-600 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Dashboard</a>
+                        <a href="transaction_history_management.html" class="text-secondary-600 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Transactions</a>
+                        <a href="transfer_payment_hub.html" class="text-secondary-600 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Transfer</a>
+                        <a href="account_settings_security_center.html" class="text-secondary-600 hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Settings</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <button class="text-secondary-600 hover:text-primary px-4 py-2 rounded-md text-sm font-medium transition-colors">Sign In</button>
+                    <a href="account_registration_onboarding.html" class="btn-primary">Open Account</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-secondary-600 hover:text-primary p-2 rounded-md" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage_banking_dashboard_hub.html" class="text-secondary-600 hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
+                <a href="user_dashboard_financial_command_center.html" class="text-secondary-600 hover:text-primary block px-3 py-2 rounded-md text-base">Dashboard</a>
+                <a href="transaction_history_management.html" class="text-secondary-600 hover:text-primary block px-3 py-2 rounded-md text-base">Transactions</a>
+                <a href="transfer_payment_hub.html" class="text-secondary-600 hover:text-primary block px-3 py-2 rounded-md text-base">Transfer</a>
+                <a href="account_settings_security_center.html" class="text-secondary-600 hover:text-primary block px-3 py-2 rounded-md text-base">Settings</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Registration Container -->
+    <div class="min-h-screen bg-gradient-to-br from-primary-50 to-accent-50 py-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header Section -->
+            <div class="text-center mb-8">
+                <h1 class="text-3xl lg:text-4xl font-bold text-primary mb-4">
+                    Create Your SecureBank Pro Account
+                </h1>
+                <p class="text-xl text-secondary-600 mb-6">
+                    Join thousands of professionals who trust us with their financial future
+                </p>
+                
+                <!-- Estimated Time & Security Badges -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-8">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-secondary-600 font-medium">5-7 minutes to complete</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="flex items-center space-x-2">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="SSL Certificate" class="w-6 h-6 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <span class="text-sm font-medium text-secondary-600">256-bit SSL</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <img src="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="FDIC Insured" class="w-6 h-6 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <span class="text-sm font-medium text-secondary-600">FDIC Insured</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="mb-8">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-sm font-medium text-secondary-600">Step <span id="current-step">1</span> of 3</span>
+                    <span class="text-sm font-medium text-secondary-600"><span id="progress-percent">33</span>% Complete</span>
+                </div>
+                <div class="w-full bg-secondary-200 rounded-full h-2">
+                    <div id="progress-bar" class="bg-accent h-2 rounded-full transition-all duration-300" style="width: 33%"></div>
+                </div>
+            </div>
+
+            <!-- Registration Form -->
+            <div class="bg-white rounded-2xl shadow-modal p-8">
+                <!-- Step 1: Basic Information -->
+                <div id="step-1" class="step-content">
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-bold text-primary mb-2">Basic Information</h2>
+                        <p class="text-secondary-600">Let's start with some basic details to create your account</p>
+                    </div>
+
+                    <form id="step-1-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-medium text-secondary-700 mb-2">First Name</label>
+                                <input type="text" id="firstName" name="firstName" class="input-field" placeholder="Enter your first name" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-medium text-secondary-700 mb-2">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" class="input-field" placeholder="Enter your last name" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-secondary-700 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="input-field" placeholder="Enter your email address" required />
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                            <p class="text-xs text-secondary-500 mt-1">We'll use this email for account notifications and security alerts</p>
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-secondary-700 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="input-field" placeholder="(555) 123-4567" required />
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                            <p class="text-xs text-secondary-500 mt-1">Required for two-factor authentication and security verification</p>
+                        </div>
+
+                        <div>
+                            <label for="password" class="block text-sm font-medium text-secondary-700 mb-2">Create Password</label>
+                            <div class="relative">
+                                <input type="password" id="password" name="password" class="input-field pr-12" placeholder="Create a strong password" required />
+                                <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center" onclick="togglePassword('password')">
+                                    <svg id="password-eye" class="h-5 w-5 text-secondary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                            
+                            <!-- Password Strength Indicator -->
+                            <div class="mt-3">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-xs font-medium text-secondary-600">Password Strength</span>
+                                    <span id="password-strength-text" class="text-xs font-medium text-secondary-500">Weak</span>
+                                </div>
+                                <div class="w-full bg-secondary-200 rounded-full h-1">
+                                    <div id="password-strength-bar" class="bg-error h-1 rounded-full transition-all duration-300" style="width: 25%"></div>
+                                </div>
+                                <div class="mt-2 space-y-1">
+                                    <div class="flex items-center text-xs">
+                                        <svg id="length-check" class="w-3 h-3 mr-2 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span class="text-secondary-500">At least 8 characters</span>
+                                    </div>
+                                    <div class="flex items-center text-xs">
+                                        <svg id="uppercase-check" class="w-3 h-3 mr-2 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span class="text-secondary-500">One uppercase letter</span>
+                                    </div>
+                                    <div class="flex items-center text-xs">
+                                        <svg id="number-check" class="w-3 h-3 mr-2 text-secondary-400" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span class="text-secondary-500">One number</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="confirmPassword" class="block text-sm font-medium text-secondary-700 mb-2">Confirm Password</label>
+                            <div class="relative">
+                                <input type="password" id="confirmPassword" name="confirmPassword" class="input-field pr-12" placeholder="Confirm your password" required />
+                                <button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center" onclick="togglePassword('confirmPassword')">
+                                    <svg id="confirmPassword-eye" class="h-5 w-5 text-secondary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                        </div>
+
+                        <!-- Security Tips -->
+                        <div class="bg-accent-50 border border-accent-200 rounded-lg p-4">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mt-0.5 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                </svg>
+                                <div>
+                                    <h4 class="text-sm font-medium text-accent-800 mb-1">Security Tips</h4>
+                                    <ul class="text-sm text-accent-700 space-y-1">
+                                        <li>• Use a unique password you haven't used elsewhere</li>
+                                        <li>• Consider using a password manager for better security</li>
+                                        <li>• We'll never ask for your password via email or phone</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 2: Identity Verification -->
+                <div id="step-2" class="step-content hidden">
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-bold text-primary mb-2">Identity Verification</h2>
+                        <p class="text-secondary-600">We need to verify your identity to comply with banking regulations and protect your account</p>
+                    </div>
+
+                    <form id="step-2-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="dateOfBirth" class="block text-sm font-medium text-secondary-700 mb-2">Date of Birth</label>
+                                <input type="date" id="dateOfBirth" name="dateOfBirth" class="input-field" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                            <div>
+                                <label for="ssn" class="block text-sm font-medium text-secondary-700 mb-2">Social Security Number</label>
+                                <input type="text" id="ssn" name="ssn" class="input-field" placeholder="XXX-XX-XXXX" maxlength="11" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                                <p class="text-xs text-secondary-500 mt-1">Required by law for identity verification</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="address" class="block text-sm font-medium text-secondary-700 mb-2">Street Address</label>
+                            <input type="text" id="address" name="address" class="input-field" placeholder="123 Main Street" required />
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div>
+                                <label for="city" class="block text-sm font-medium text-secondary-700 mb-2">City</label>
+                                <input type="text" id="city" name="city" class="input-field" placeholder="New York" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                            <div>
+                                <label for="state" class="block text-sm font-medium text-secondary-700 mb-2">State</label>
+                                <select id="state" name="state" class="input-field" required>
+                                    <option value>Select State</option>
+                                    <option value="AL">Alabama</option>
+                                    <option value="CA">California</option>
+                                    <option value="FL">Florida</option>
+                                    <option value="NY">New York</option>
+                                    <option value="TX">Texas</option>
+                                </select>
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                            <div>
+                                <label for="zipCode" class="block text-sm font-medium text-secondary-700 mb-2">ZIP Code</label>
+                                <input type="text" id="zipCode" name="zipCode" class="input-field" placeholder="10001" maxlength="5" required />
+                                <div class="error-message hidden text-error text-sm mt-1"></div>
+                            </div>
+                        </div>
+
+                        <!-- Document Upload -->
+                        <div>
+                            <label class="block text-sm font-medium text-secondary-700 mb-2">Identity Document</label>
+                            <div class="border-2 border-dashed border-secondary-300 rounded-lg p-6 text-center hover:border-accent transition-colors">
+                                <svg class="mx-auto h-12 w-12 text-secondary-400 mb-4" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                                    <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <div class="text-sm text-secondary-600 mb-2">
+                                    <span class="font-medium text-accent cursor-pointer">Upload a file</span> or drag and drop
+                                </div>
+                                <p class="text-xs text-secondary-500">Driver's License, Passport, or State ID (PNG, JPG up to 10MB)</p>
+                                <input type="file" id="identityDocument" name="identityDocument" class="hidden" accept=".png,.jpg,.jpeg,.pdf" required />
+                            </div>
+                            <div class="error-message hidden text-error text-sm mt-1"></div>
+                        </div>
+
+                        <!-- Privacy Notice -->
+                        <div class="bg-primary-50 border border-primary-200 rounded-lg p-4">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-primary mt-0.5 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <div>
+                                    <h4 class="text-sm font-medium text-primary-800 mb-1">Your Privacy is Protected</h4>
+                                    <p class="text-sm text-primary-700">
+                                        All personal information is encrypted and stored securely. We only use this data for account verification and never share it with third parties without your consent.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 3: Account Preferences & Security -->
+                <div id="step-3" class="step-content hidden">
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-bold text-primary mb-2">Account Preferences & Security</h2>
+                        <p class="text-secondary-600">Customize your account settings and security preferences</p>
+                    </div>
+
+                    <form id="step-3-form" class="space-y-6">
+                        <!-- Account Type -->
+                        <div>
+                            <label class="block text-sm font-medium text-secondary-700 mb-4">Account Type</label>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="relative">
+                                    <input type="radio" id="personal" name="accountType" value="personal" class="sr-only" checked />
+                                    <label for="personal" class="flex items-center p-4 border-2 border-secondary-200 rounded-lg cursor-pointer hover:border-accent transition-colors account-type-option">
+                                        <div class="flex-shrink-0 mr-4">
+                                            <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold text-primary">Personal Account</h3>
+                                            <p class="text-sm text-secondary-600">For individual banking needs</p>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="relative">
+                                    <input type="radio" id="business" name="accountType" value="business" class="sr-only" />
+                                    <label for="business" class="flex items-center p-4 border-2 border-secondary-200 rounded-lg cursor-pointer hover:border-accent transition-colors account-type-option">
+                                        <div class="flex-shrink-0 mr-4">
+                                            <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-lg font-semibold text-primary">Business Account</h3>
+                                            <p class="text-sm text-secondary-600">For business and commercial use</p>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Security Settings -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-primary mb-4">Security Settings</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center justify-between p-4 bg-secondary-50 rounded-lg">
+                                    <div class="flex items-center">
+                                        <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M2 5a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 002 2H4a2 2 0 01-2-2V5zm3 1h6v4H5V6zm6 6H5v2h6v-2z" clip-rule="evenodd"/>
+                                            <path d="M15 7h1a2 2 0 012 2v5.5a1.5 1.5 0 01-3 0V9a1 1 0 00-1-1h-1v-1z"/>
+                                        </svg>
+                                        <div>
+                                            <h4 class="font-medium text-secondary-700">Two-Factor Authentication</h4>
+                                            <p class="text-sm text-secondary-500">Add an extra layer of security to your account</p>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" id="twoFactor" name="twoFactor" class="sr-only peer" checked />
+                                        <div class="w-11 h-6 bg-secondary-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-accent-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-secondary-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent"></div>
+                                    </label>
+                                </div>
+
+                                <div class="flex items-center justify-between p-4 bg-secondary-50 rounded-lg">
+                                    <div class="flex items-center">
+                                        <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                        </svg>
+                                        <div>
+                                            <h4 class="font-medium text-secondary-700">Email Notifications</h4>
+                                            <p class="text-sm text-secondary-500">Receive alerts for transactions and security events</p>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" id="emailNotifications" name="emailNotifications" class="sr-only peer" checked />
+                                        <div class="w-11 h-6 bg-secondary-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-accent-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-secondary-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent"></div>
+                                    </label>
+                                </div>
+
+                                <div class="flex items-center justify-between p-4 bg-secondary-50 rounded-lg">
+                                    <div class="flex items-center">
+                                        <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                        </svg>
+                                        <div>
+                                            <h4 class="font-medium text-secondary-700">SMS Alerts</h4>
+                                            <p class="text-sm text-secondary-500">Get text messages for important account activities</p>
+                                        </div>
+                                    </div>
+                                    <label class="relative inline-flex items-center cursor-pointer">
+                                        <input type="checkbox" id="smsAlerts" name="smsAlerts" class="sr-only peer" checked />
+                                        <div class="w-11 h-6 bg-secondary-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-accent-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-secondary-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent"></div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <input type="checkbox" id="terms" name="terms" class="mt-1 h-4 w-4 text-accent focus:ring-accent border-secondary-300 rounded" required />
+                                <label for="terms" class="ml-3 text-sm text-secondary-700">
+                                    I agree to the <a href="javascript:void(0)" class="text-accent hover:text-accent-700 font-medium">Terms of Service</a> and <a href="javascript:void(0)" class="text-accent hover:text-accent-700 font-medium">Privacy Policy</a>
+                                </label>
+                            </div>
+                            <div class="flex items-start">
+                                <input type="checkbox" id="marketing" name="marketing" class="mt-1 h-4 w-4 text-accent focus:ring-accent border-secondary-300 rounded" />
+                                <label for="marketing" class="ml-3 text-sm text-secondary-700">
+                                    I would like to receive marketing communications about new features and services (optional)
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="flex justify-between items-center pt-8 border-t border-secondary-200">
+                    <button id="prev-btn" class="btn-secondary hidden" onclick="previousStep()">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                        Previous
+                    </button>
+                    <div class="flex-1"></div>
+                    <button id="next-btn" class="btn-primary" onclick="nextStep()">
+                        Next
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    <button id="submit-btn" class="btn-primary hidden" onclick="submitRegistration()">
+                        Create Account
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div class="mt-8 text-center">
+                <div class="flex flex-wrap justify-center items-center gap-8">
+                    <div class="flex items-center space-x-2">
+                        <img src="https://cdn.pixabay.com/photo/2017/06/10/07/18/list-2389219_1280.png" alt="Bank Grade Security" class="w-8 h-8 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <span class="text-sm font-medium text-secondary-600">Bank-Grade Security</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Data Encryption" class="w-8 h-8 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <span class="text-sm font-medium text-secondary-600">256-bit Encryption</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="FDIC Protection" class="w-8 h-8 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <span class="text-sm font-medium text-secondary-600">FDIC Protected</span>
+                    </div>
+                </div>
+                <p class="text-xs text-secondary-500 mt-4 max-w-2xl mx-auto">
+                    Your personal information is protected by the same security standards used by major financial institutions. We never store sensitive data in plain text and all communications are encrypted.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-accent" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v8c0 7.732 5.943 14.067 13.6 14.933.5.067 1.3.067 1.8 0C27.057 30.067 33 23.732 33 16V8L16 2zm0 2.236L6 9.236v6.764c0 6.268 4.943 11.467 10 12.236 5.057-.769 10-5.968 10-12.236V9.236L16 4.236z"/>
+                            <path d="M14 12h4v8h-4v-8zm2-4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-bold">SecureBank Pro</span>
+                    </div>
+                    <p class="text-secondary-300 mb-4">
+                        Next-generation digital banking platform combining enterprise-grade security with intuitive design. Your money, your control, our security.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-accent transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-accent transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-400 hover:text-accent transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="user_dashboard_financial_command_center.html" class="text-secondary-300 hover:text-accent transition-colors">Dashboard</a></li>
+                        <li><a href="transaction_history_management.html" class="text-secondary-300 hover:text-accent transition-colors">Transactions</a></li>
+                        <li><a href="transfer_payment_hub.html" class="text-secondary-300 hover:text-accent transition-colors">Transfer Money</a></li>
+                        <li><a href="account_settings_security_center.html" class="text-secondary-300 hover:text-accent transition-colors">Account Settings</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-colors">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-colors">Security Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-secondary-300 hover:text-accent transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-700 mt-8 pt-8 text-center">
+                <p class="text-secondary-400">
+                    © 2025 SecureBank Pro. All Rights Reserved. | FDIC Insured | Equal Housing Lender
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        function togglePassword(fieldId) {
+            const field = document.getElementById(fieldId);
+            const eyeIcon = document.getElementById(fieldId + '-eye');
+            
+            if (field.type === 'password') {
+                field.type = 'text';
+                eyeIcon.innerHTML = `
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.878 9.878L8.464 8.464M9.878 9.878a3 3 0 00-.007 4.243m4.242-4.242L15.536 8.464M14.122 14.121a3 3 0 00-.007-4.243m0 4.243l1.414 1.414M14.122 14.121L8.464 8.464" />
+                `;
+            } else {
+                field.type = 'password';
+                eyeIcon.innerHTML = `
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                `;
+            }
+        }
+
+        function updatePasswordStrength() {
+            const password = document.getElementById('password').value;
+            const strengthBar = document.getElementById('password-strength-bar');
+            const strengthText = document.getElementById('password-strength-text');
+            const lengthCheck = document.getElementById('length-check');
+            const uppercaseCheck = document.getElementById('uppercase-check');
+            const numberCheck = document.getElementById('number-check');
+
+            let strength = 0;
+            let strengthLabel = 'Weak';
+            let strengthColor = 'bg-error';
+
+            // Check length
+            if (password.length >= 8) {
+                strength += 25;
+                lengthCheck.classList.remove('text-secondary-400');
+                lengthCheck.classList.add('text-accent');
+            } else {
+                lengthCheck.classList.remove('text-accent');
+                lengthCheck.classList.add('text-secondary-400');
+            }
+
+            // Check uppercase
+            if (/[A-Z]/.test(password)) {
+                strength += 25;
+                uppercaseCheck.classList.remove('text-secondary-400');
+                uppercaseCheck.classList.add('text-accent');
+            } else {
+                uppercaseCheck.classList.remove('text-accent');
+                uppercaseCheck.classList.add('text-secondary-400');
+            }
+
+            // Check numbers
+            if (/[0-9]/.test(password)) {
+                strength += 25;
+                numberCheck.classList.remove('text-secondary-400');
+                numberCheck.classList.add('text-accent');
+            } else {
+                numberCheck.classList.remove('text-accent');
+                numberCheck.classList.add('text-secondary-400');
+            }
+
+            // Check special characters
+            if (/[!@#$%^&*(),.?":{}|<>]/.test(password)) {
+                strength += 25;
+            }
+
+            if (strength >= 75) {
+                strengthLabel = 'Strong';
+                strengthColor = 'bg-accent';
+            } else if (strength >= 50) {
+                strengthLabel = 'Medium';
+                strengthColor = 'bg-warning';
+            }
+
+            strengthBar.style.width = strength + '%';
+            strengthBar.className = `h-1 rounded-full transition-all duration-300 ${strengthColor}`;
+            strengthText.textContent = strengthLabel;
+        }
+
+        function validateStep(step) {
+            const form = document.getElementById(`step-${step}-form`);
+            const inputs = form.querySelectorAll('input[required], select[required]');
+            let isValid = true;
+
+            inputs.forEach(input => {
+                const errorDiv = input.parentNode.querySelector('.error-message');
+                
+                if (!input.value.trim()) {
+                    showError(input, 'This field is required');
+                    isValid = false;
+                } else {
+                    hideError(input);
+                    
+                    // Additional validation
+                    if (input.type === 'email' && !isValidEmail(input.value)) {
+                        showError(input, 'Please enter a valid email address');
+                        isValid = false;
+                    }
+                    
+                    if (input.name === 'confirmPassword' && input.value !== document.getElementById('password').value) {
+                        showError(input, 'Passwords do not match');
+                        isValid = false;
+                    }
+                    
+                    if (input.name === 'ssn' && !isValidSSN(input.value)) {
+                        showError(input, 'Please enter a valid SSN (XXX-XX-XXXX)');
+                        isValid = false;
+                    }
+                }
+            });
+
+            // Check terms checkbox in step 3
+            if (step === 3) {
+                const termsCheckbox = document.getElementById('terms');
+                if (!termsCheckbox.checked) {
+                    alert('Please accept the Terms of Service and Privacy Policy to continue.');
+                    isValid = false;
+                }
+            }
+
+            return isValid;
+        }
+
+        function showError(input, message) {
+            const errorDiv = input.parentNode.querySelector('.error-message');
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.classList.remove('hidden');
+            }
+            input.classList.add('border-error');
+        }
+
+        function hideError(input) {
+            const errorDiv = input.parentNode.querySelector('.error-message');
+            if (errorDiv) {
+                errorDiv.classList.add('hidden');
+            }
+            input.classList.remove('border-error');
+        }
+
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function isValidSSN(ssn) {
+            const ssnRegex = /^\d{3}-\d{2}-\d{4}$/;
+            return ssnRegex.test(ssn);
+        }
+
+        function updateProgress() {
+            const progressBar = document.getElementById('progress-bar');
+            const progressPercent = document.getElementById('progress-percent');
+            const currentStepSpan = document.getElementById('current-step');
+            
+            const percentage = (currentStep / totalSteps) * 100;
+            
+            progressBar.style.width = percentage + '%';
+            progressPercent.textContent = Math.round(percentage);
+            currentStepSpan.textContent = currentStep;
+        }
+
+        function showStep(step) {
+            // Hide all steps
+            for (let i = 1; i <= totalSteps; i++) {
+                document.getElementById(`step-${i}`).classList.add('hidden');
+            }
+            
+            // Show current step
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+            
+            // Update navigation buttons
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const submitBtn = document.getElementById('submit-btn');
+            
+            if (step === 1) {
+                prevBtn.classList.add('hidden');
+            } else {
+                prevBtn.classList.remove('hidden');
+            }
+            
+            if (step === totalSteps) {
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+            } else {
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            }
+            
+            updateProgress();
+        }
+
+        function nextStep() {
+            if (validateStep(currentStep)) {
+                if (currentStep < totalSteps) {
+                    currentStep++;
+                    showStep(currentStep);
+                }
+            }
+        }
+
+        function previousStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                showStep(currentStep);
+            }
+        }
+
+        function submitRegistration() {
+            if (validateStep(currentStep)) {
+                // Show loading state
+                const submitBtn = document.getElementById('submit-btn');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = `
+                    <svg class="animate-spin -ml-1 mr-3 h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    Creating Account...
+                `;
+                submitBtn.disabled = true;
+
+                // Simulate account creation
+                setTimeout(() => {
+                    alert('Account created successfully! Welcome to SecureBank Pro.');
+                    window.location.href = 'user_dashboard_financial_command_center.html';
+                }, 2000);
+            }
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            // Password strength checker
+            document.getElementById('password').addEventListener('input', updatePasswordStrength);
+            
+            // SSN formatting
+            document.getElementById('ssn').addEventListener('input', function(e) {
+                let value = e.target.value.replace(/\D/g, '');
+                if (value.length >= 6) {
+                    value = value.substring(0, 3) + '-' + value.substring(3, 5) + '-' + value.substring(5, 9);
+                } else if (value.length >= 4) {
+                    value = value.substring(0, 3) + '-' + value.substring(3);
+                }
+                e.target.value = value;
+            });
+
+            // Phone formatting
+            document.getElementById('phone').addEventListener('input', function(e) {
+                let value = e.target.value.replace(/\D/g, '');
+                if (value.length >= 6) {
+                    value = '(' + value.substring(0, 3) + ') ' + value.substring(3, 6) + '-' + value.substring(6, 10);
+                } else if (value.length >= 3) {
+                    value = '(' + value.substring(0, 3) + ') ' + value.substring(3);
+                }
+                e.target.value = value;
+            });
+
+            // Account type selection
+            document.querySelectorAll('input[name="accountType"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    document.querySelectorAll('.account-type-option').forEach(option => {
+                        option.classList.remove('border-accent', 'bg-accent-50');
+                        option.classList.add('border-secondary-200');
+                    });
+                    
+                    if (this.checked) {
+                        const label = this.nextElementSibling;
+                        label.classList.remove('border-secondary-200');
+                        label.classList.add('border-accent', 'bg-accent-50');
+                    }
+                });
+            });
+
+            // File upload handling
+            document.getElementById('identityDocument').addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const uploadArea = e.target.parentNode;
+                    uploadArea.innerHTML = `
+                        <svg class="mx-auto h-12 w-12 text-accent mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div class="text-sm text-accent font-medium mb-2">${file.name}</div>
+                        <p class="text-xs text-secondary-500">File uploaded successfully</p>
+                    `;
+                }
+            });
+
+            // Initialize first step
+            showStep(1);
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuButton = event.target.closest('button');
+            
+            if (!menuButton && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
